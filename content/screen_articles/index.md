@@ -44,7 +44,72 @@ Clicking the header opens the following dialog, allowing you to bulk-assign or r
 
 ![Launch application](image/dialog_article_labels_bulk.png)
 
-## Column "C"
+## Column: C
 
-Click a cell to add a checkmark.
+**Click** a cell to add a checkmark.
 It is mainly used for bulk assigning and removing labels.
+
+![Launch application](image/table_column_c.png)
+
+## Column Header:
+
+**Click** Select All, Deselect All
+
+![Launch application](image/table_column_header_c.png)
+
+## ToolBar
+
+The toolbar lets you search by keyword, filter, and sort.
+
+![Launch application](image/toolbar.png)
+
+### Keyword Search
+
+- Searchable fields: article title, body content (fetched articles only), and author name.
+- Supports `AND`, `OR`, and `NOT` operators.
+  - `strategy growth` — same as `strategy and growth`
+  - `marketing or sales`
+  - `not advertising`
+  - `(marketing or sales) and strategy`
+- Use double quotes to search for exact phrases containing spaces.
+  - `"business model"`
+- Supports grouping with parentheses `()`.
+  - `(marketing or sales) and "business model"`
+
+### Content
+- **Free:** Free articles
+- **Paid:** Paid articles
+- **N/A:** Article content not yet fetched
+
+### Tag
+- Filter by tags associated with the article
+
+### Sort
+- **Newest:** Sort by newest first
+- **Oldest:** Sort by oldest first
+- **Title:** Sort alphabetically by title
+
+### Filter by label
+
+![Launch application](image/button_label.png)
+
+Opens the Label Filter dialog.
+
+![Launch application](image/dialog_label_filter.png)
+
+Label filtering is disabled.
+
+![Launch application](image/button_label.png)
+
+Label filtering is enabled.
+
+![Launch application](image/button_label_check.png)
+
+### Export (CSV Format)
+
+![Launch application](image/button_export.png)
+
+You can export the filtered results as a CSV file.
+
+
+

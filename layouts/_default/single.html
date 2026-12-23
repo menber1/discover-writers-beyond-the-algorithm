@@ -1,7 +1,7 @@
 {{ define "main" }}
 <article class="page-article">
   <div class="container">
-    <div class="page-content">
+    <div class="page-content{{ if eq .RelPermalink "/documents/" }} doc-index{{ end }}">
       {{ .Content }}
     </div>
   </div>
