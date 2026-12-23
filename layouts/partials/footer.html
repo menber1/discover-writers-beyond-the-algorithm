@@ -1,0 +1,15 @@
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <nav class="footer-nav">
+      {{ range site.Menus.main }}
+        <a href="{{ .URL }}">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+
+    <p class="copyright">
+      © {{ now.Year }} Discover Writers Beyond the Algorithm
+    </p>
+  </div>
+</footer>
+

@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="container header-inner">
+    
+    <a class="site-logo" href="{{ site.Home.RelPermalink }}">
+      {{ with resources.Get "image/icon_512x512.png" }}
+        <img src="{{ .RelPermalink }}" alt="" class="site-logo-icon">
+      {{ end }}
+      <span>Discover : Writers Beyond the Algorithm</span>
+    </a>
+
+    <nav class="main-nav">
+      {{ range site.Menus.main }}
+        <a href="{{ .URL }}">{{ .Name }}</a>
+      {{ end }}
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+
+baseURL = "https://example.github.io/"
+languageCode = "en-us"
+title = "Discover Writers Beyond the Algorithm"
+defaultContentLanguage = "en"
+
+[params]
+  description = "Discover independent writers beyond algorithmic recommendations."
+  author = "Discover Writers Beyond the Algorithm"
+
+[[menus.main]]
+  name = "Top"
+  pageRef = "/"
+  weight = 1
+
+[[menus.main]]
+  name = "Manual"
+  pageRef = "/manual"
+  weight = 2
+
+[[menus.main]]
+  name = "Download"
+  pageRef = "/download"
+  weight = 3
+
+[[menus.main]]
+  name = "Terms of Use"
+  pageRef = "/terms"
+  weight = 4
+
+[[menus.main]]
+  name = "Feedback"
+  pageRef = "/feedback"
+  weight = 5
+

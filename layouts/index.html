@@ -1,0 +1,90 @@
+
+{{ define "main" }}
+
+
+<section class="hero-showcase">
+  <h1 class="hero-showcase-title">
+    Discover : Writers Beyond the Algorithm
+  </h1>
+
+  <p class="hero-caption">
+    Beyond Medium's recommendation system and publication-centered ecosystem.
+    <br>
+    This unofficial Medium tool was created to enable information discovery
+    free from anyone's control.
+  </p>
+
+  {{ with resources.Get "image/page_dashboard.png" }}
+    <img
+      class="hero-showcase-image"
+      src="{{ .RelPermalink }}"
+      alt="Discover Writers Beyond the Algorithm - Dashboard"
+    >
+  {{ end }}
+
+  <div class="hero-download">
+    <a class="button button-dark" href="{{ "download/" | relURL }}">
+      Download ( Windows )
+    </a>
+
+    <a class="button button-dark" href="{{ "download/" | relURL }}">
+      Download ( Linux )
+    </a>
+  </div>
+</section>
+
+<section class="steps-section">
+  <div class="steps-list">
+    <article class="step-card">
+      <div class="step-image">
+        {{ with resources.Get "image/step_1.png" }}
+          <img src="{{ .RelPermalink }}" alt="Discover Writers">
+        {{ end }}
+      </div>
+      <div class="step-content">
+        <h3>This Is Not an RSS Reader</h3>
+        <p>Discover isn't an RSS reader. It isn't designed for reading articles—and that's not what it's meant to do.</p>
+      </div>
+    </article>
+
+    <article class="step-card">
+      <div class="step-image">
+        {{ with resources.Get "image/step_2.png" }}
+          <img src="{{ .RelPermalink }}" alt="Explore Articles">
+        {{ end }}
+      </div>
+      <div class="step-content">
+        <h3>Are You Tired of Recommendations?</h3>
+        <p>Do you feel that the articles recommended to you tend to be biased? Or perhaps you simply haven't noticed that bias.</p>
+      </div>
+    </article>
+
+    <article class="step-card">
+      <div class="step-image">
+        {{ with resources.Get "image/step_3.png" }}
+          <img src="{{ .RelPermalink }}" alt="Go Beyond the Algorithm">
+        {{ end }}
+      </div>
+      <div class="step-content">
+        <h3>What's Best for the Majority Isn't Necessarily What's Best for You.</h3>
+        <p>Does what works best for the majority align with what's best for you? Will you keep accepting content that doesn't suit you simply because you have no other options?</p>
+      </div>
+    </article>
+
+    <article class="step-card">
+      <div class="step-image">
+        {{ with resources.Get "image/step_4.png" }}
+          <img src="{{ .RelPermalink }}" alt="Build Your Collection">
+        {{ end }}
+      </div>
+      <div class="step-content">
+        <h3>Find What Works for You.</h3>
+        <p>Discover: Writers Beyond the Algorithm is a tool that helps you discover content that suits you, without being controlled by conventional recommendation systems.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+{{ end }}
+
