@@ -7,17 +7,17 @@ layout: "single"
 
 # Getting Started
 
-## Launching the Application
+## 1. Launching the Application
 
 Double-click `discover_writers_beyond_the_algorithm.exe` in the root folder.
 
 ![Launch application](image/explorer_startup_file.png)
 
-## Initial Setup
+## 2. Initial Setup
 
 The RSS Fetch screen retrieves Medium RSS feeds. Click the "Fetch RSS" button to import metadata for recently published articles into the app.
 
-![Launch application](image/page_rss_fetch.png)
+![Launch application](image/page_rss_fetch_blank.png)
 
 First, click Tags in the sidebar to open the Tags screen.
 
@@ -31,9 +31,9 @@ Click the Add Tag button to register keywords of interest as tags.
 
 The tag is registered.
 
-![Launch application](image/dialog_added_tag.png)
+![Launch application](image/page_tags_added.png)
 
-## Importing RSS Feeds
+## 3. Importing RSS Feeds
 
 Return to the RSS Fetch screen.
 
@@ -41,9 +41,9 @@ Return to the RSS Fetch screen.
 
 Click the Fetch RSS button to start importing RSS feeds.
 
-![Launch application](image/page_rss_fetch.png)
+![Launch application](image/page_rss_fetch_get_data.png)
 
-## Filtering Articles
+## 4. Filtering Articles
 
 Open the Articles screen.
 
@@ -55,7 +55,7 @@ On the Articles screen, you can view article metadata. You can narrow down artic
 
 Double-click the title to open the corresponding Medium page.
 
-## Leveraging Data and Automated Collection
+## 5. Leveraging Data and Automated Collection
 
 When you first start using the app, its usefulness may feel limited because only a small amount of data has been collected. However, this app truly shines as data accumulates over time. It becomes a powerful assistant for uncovering the best content from a vast pool of metadata.
 
