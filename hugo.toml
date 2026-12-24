@@ -1,6 +1,6 @@
 
 baseURL = "https://menber1.github.io/discover-writers-beyond-the-algorithm/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Discover Writers Beyond the Algorithm"
 defaultContentLanguage = "en"
 
