@@ -1,6 +1,7 @@
 
 {{ define "main" }}
-
+{{ $winIcon := resources.Get "image/icon_windows_512x512.svg" }}
+{{ $linuxIcon := resources.Get "image/icon_linux_512x512.svg" }}
 
 <section class="hero-showcase">
   <h1 class="hero-showcase-title">
@@ -22,15 +23,29 @@
     >
   {{ end }}
 
-  <div class="hero-download">
-    <a class="button button-dark" href="{{ "download/" | relURL }}">
-      Download ( Windows )
+  <div class="download-actions" role="group" aria-label="Download">
+    <a class="download-card" href="{{ .Site.Params.download_windows_url | default "#download-windows" }}" download>
+      {{ with $winIcon }}
+        <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
+      {{ end }}
+      <span class="download-card__body">
+        <span class="download-card__title">Download for Windows</span>
+        <span class="download-card__meta">v0.2.0 · .zip</span>
+      </span>
     </a>
 
-    <a class="button button-dark" href="{{ "download/" | relURL }}">
-      Download ( Linux )
+    <a class="download-card" href="{{ .Site.Params.download_linux_url | default "#download-linux" }}" download>
+      {{ with $linuxIcon }}
+        <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
+      {{ end }}
+      <span class="download-card__body">
+        <span class="download-card__title">Download for Linux</span>
+        <span class="download-card__meta">v0.2.0 · tar.gz</span>
+      </span>
     </a>
   </div>
+
+
 </section>
 
 <section class="steps-section">
