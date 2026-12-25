@@ -773,3 +773,21 @@ a {
   margin-right: 6px;
   font-weight: 600;
 }
+
+.page-content .highlight {
+  margin: 24px 0;
+}
+
+.page-content pre {
+  margin: 0;
+  padding: 18px 22px;
+  border-radius: 6px;
+  overflow-x: auto;
+  outline: none;
+}
+
+.page-content pre code {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}

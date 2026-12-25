@@ -56,3 +56,52 @@ With this setup, rss_fetcher.exe will now run in the background when you log in.
 
 ![Launch application](image/create_basic_task_step_7.png)
 
+## Linux systemctl
+
+On Linux, you can automate RSS collection using `systemctl`. This guide sets up automatic execution at login.
+
+### Create `rss-fetcher.service`
+
+Create the `rss-fetcher.service` file at the following path:
+`~/.config/systemd/user/rss-fetcher.service`
+
+Update the following settings depending on where the app is installed:
+`WorkingDirectory=`
+`ExecStart=`
+
+The example below assumes the app is installed directly under `/home/user1/`.
+
+```ini
+[Unit]
+Description=Discover Writers Beyond the Algorithm RSS Fetcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/user1/discover_writers_beyond_the_Algorithm_v1.0_linux-x86_64-3.14
+ExecStart=/home/user1/discover_writers_beyond_the_Algorithm_v1.0_linux-x86_64-3.14/rss_fetcher
+
+[Install]
+WantedBy=default.target
+```
+### Enable Automatic Execution
+
+Run the following command in bash:
+
+```bash
+systemctl --user enable rss-fetcher.service
+
+```
+That's it. rss_fetcher will run in the background at login.
+
+### Stopping Automatic Execution
+
+To stop or disable the automatic execution, run the following command in bash:
+
+```bash
+systemctl --user disable rss-fetcher.service
+
+```
+
+
