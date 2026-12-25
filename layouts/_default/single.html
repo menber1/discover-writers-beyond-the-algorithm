@@ -2,8 +2,12 @@
 <article class="page-article">
   <div class="container">
     <div class="page-content{{ if eq .RelPermalink "/documents/" }} doc-index{{ end }}">
+      {{ if ne .RelPermalink "/documents/" }}
+        <p><a href="{{ "documents/" | relURL }}">← Back to Documents</a></p>
+      {{ end }}
       {{ .Content }}
       {{ if ne .RelPermalink "/documents/" }}
+        <br>
         <p><a href="{{ "documents/" | relURL }}">← Back to Documents</a></p>
       {{ end }}
     </div>
