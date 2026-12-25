@@ -18,8 +18,4 @@ defaultContentLanguage = "en"
   pageRef = "/documents"
   weight = 2
 
-[[menus.main]]
-  name = "GitHubDiscussions"
-  pageRef = "/"
-  weight = 3
 
