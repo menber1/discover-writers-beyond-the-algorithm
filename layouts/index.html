@@ -24,40 +24,44 @@
   {{ end }}
 
   <div class="download-actions" role="group" aria-label="Download">
-    <a class="download-card" href="{{ .Site.Params.download_windows_url | default "#download-windows" }}" download>
-      {{ with $winIcon }}
-        <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
-      {{ end }}
-      <span class="download-card__body">
-        <span class="download-card__title">Download for Windows</span>
-        <span class="download-card__meta">v1.0 · .zip</span>
-      </span>
-    </a>
+    <div class="download-item">
+      <a class="download-card" href="{{ .Site.Params.download_windows_url | default "#download-windows" }}" download>
+        {{ with $winIcon }}
+          <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
+        {{ end }}
+        <span class="download-card__body">
+          <span class="download-card__title">Download for Windows</span>
+          <span class="download-card__meta">v1.0 · .zip</span>
+        </span>
+      </a>
 
-    <a class="download-card" href="{{ .Site.Params.download_linux_url | default "#download-linux" }}" download>
-      {{ with $linuxIcon }}
-        <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
-      {{ end }}
-      <span class="download-card__body">
-        <span class="download-card__title">Download for Linux</span>
-        <span class="download-card__meta">v1.0 · tar.xz</span>
-      </span>
-    </a>
-  </div>
-  
-  <div class="download-checksum">
-    <code class="download-checksum__file">discover_writers_beyond_the_algorithm_v1.0_win-amd64-3.14.zip</code>
-    <div class="download-checksum__row">
-      <span class="download-checksum__label">SHA-256</span>
-      <code class="download-checksum__hash">caf4e0f1c1fe1df9f289ad5de240734fb24f43d107cf77167bf0fcf058240181</code>
+      <div class="download-checksum">
+        <code class="download-checksum__file">discover_writers_beyond_the_algorithm_v1.0_win-amd64-3.14.zip</code>
+        <div class="download-checksum__row">
+          <span class="download-checksum__label">SHA-256</span>
+          <code class="download-checksum__hash">caf4e0f1c1fe1df9f289ad5de240734fb24f43d107cf77167bf0fcf058240181</code>
+        </div>
+      </div>
     </div>
-  </div>
+    <br>
+    <div class="download-item">
+      <a class="download-card" href="{{ .Site.Params.download_linux_url | default "#download-linux" }}" download>
+        {{ with $linuxIcon }}
+          <img class="download-card__icon" src="{{ .RelPermalink }}" alt="" width="64" height="64" aria-hidden="true">
+        {{ end }}
+        <span class="download-card__body">
+          <span class="download-card__title">Download for Linux</span>
+          <span class="download-card__meta">v1.0 · tar.xz</span>
+        </span>
+      </a>
 
-  <div class="download-checksum">
-    <code class="download-checksum__file">discover_writers_beyond_the_algorithm_v1.0_linux-x86_64-3.14.tar.xz</code>
-    <div class="download-checksum__row">
-      <span class="download-checksum__label">SHA-256</span>
-      <code class="download-checksum__hash">76db39b02b6d95086c902c5e9da8ca0c4de5ab355dc612fbd3b3954be099ae3d</code>
+      <div class="download-checksum">
+        <code class="download-checksum__file">discover_writers_beyond_the_algorithm_v1.0_linux-x86_64-3.14.tar.xz</code>
+        <div class="download-checksum__row">
+          <span class="download-checksum__label">SHA-256</span>
+          <code class="download-checksum__hash">76db39b02b6d95086c902c5e9da8ca0c4de5ab355dc612fbd3b3954be099ae3d</code>
+        </div>
+      </div>
     </div>
   </div>
 </section>

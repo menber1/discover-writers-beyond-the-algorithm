@@ -694,9 +694,10 @@ a {
 .download-actions {
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
+  width: fit-content;
   gap: 20px;
-  margin-top: 40px;
+  margin: 40px auto 0;
 }
 
 .download-card {
@@ -761,6 +762,7 @@ a {
 }
 
 .download-checksum {
+  text-align: left;
   margin-top: 12px;
   font-size: 12px;
   color: var(--color-muted);
