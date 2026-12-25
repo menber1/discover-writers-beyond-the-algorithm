@@ -678,13 +678,13 @@ a {
 }
 
 /* Documents index links */
-.doc-index a {
+.page-article .page-content a {
   color: #1d4ed8;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.doc-index a:hover {
+.page-article .page-content a:hover {
   color: #1e40af;
 }
 
