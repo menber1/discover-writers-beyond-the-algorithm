@@ -1,5 +1,5 @@
 
-baseURL = "https://menber1.github.io/discover-writers-beyond-the-algorithm/"
+baseURL = "https://uw-1.github.io/discover-writers-beyond-the-algorithm/"
 locale = "en-us"
 title = "Discover Writers Beyond the Algorithm"
 defaultContentLanguage = "en"
@@ -7,8 +7,8 @@ defaultContentLanguage = "en"
 [params]
   description = "Discover independent writers beyond algorithmic recommendations."
   author = "Discover Writers Beyond the Algorithm"
-  download_linux_url = "https://github.com/menber1/discover-writers-beyond-the-algorithm/releases/download/v1.0-Linux/discover_writers_beyond_the_algorithm_v1.0_linux-x86_64-3.14.tar.xz"
-  download_windows_url = "https://github.com/menber1/discover-writers-beyond-the-algorithm/releases/download/v1.0-windows/discover_writers_beyond_the_algorithm_v1.0_win-amd64-3.14.zip"
+  download_linux_url = "https://github.com/uw-1/discover-writers-beyond-the-algorithm/releases/download/v1.0-Linux/discover_writers_beyond_the_algorithm_v1.0_linux-x86_64-3.14.tar.xz"
+  download_windows_url = "https://github.com/uw-1/discover-writers-beyond-the-algorithm/releases/download/v1.0-windows/discover_writers_beyond_the_algorithm_v1.0_win-amd64-3.14.zip"
 
 [[menus.main]]
   name = "Top"
