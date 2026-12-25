@@ -3,6 +3,9 @@
   <div class="container">
     <div class="page-content{{ if eq .RelPermalink "/documents/" }} doc-index{{ end }}">
       {{ .Content }}
+      {{ if ne .RelPermalink "/documents/" }}
+        <p><a href="{{ "documents/" | relURL }}">← Back to Documents</a></p>
+      {{ end }}
     </div>
   </div>
 </article>
